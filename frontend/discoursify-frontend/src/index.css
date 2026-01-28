@@ -1,0 +1,120 @@
+/* Global Resets */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  overflow-x: hidden;
+}
+
+/* Animations & Utilities */
+.cursor-pointer { cursor: pointer; }
+
+/* Hero Section */
+.hero-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: white;
+}
+
+/* Cards */
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* Search Results */
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  max-height: 300px;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Modal */
+.modal-overlay {
+  background-color: rgba(0,0,0,0.5);
+  display: block; /* Ensure it shows when class is applied */
+}
+
+/* Meeting & Chat */
+.chat-messages {
+  height: 250px;
+  overflow-y: auto;
+  background: #f1f3f5;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.video-tile {
+  aspect-ratio: 16/9;
+  background: #2c3e50;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.pinned-view {
+  height: 100%;
+  min-height: 400px;
+  background: #000;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #0d6efd;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* AI Features */
+@keyframes gradient-animation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.ai-btn-gradient {
+  background: linear-gradient(270deg, #6a11cb, #2575fc, #8e44ad);
+  background-size: 200% 200%;
+  animation: gradient-animation 3s ease infinite;
+  border: none;
+  color: white;
+}
+
+.ai-text-gradient {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ai-coach-panel {
+  position: absolute;
+  bottom: 80px;
+  right: 20px;
+  width: 300px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  z-index: 1000;
+  border: 1px solid #e9ecef;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #888; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
