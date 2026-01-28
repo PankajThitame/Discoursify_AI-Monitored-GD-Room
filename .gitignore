@@ -1,0 +1,19 @@
+# Node
+node_modules/
+frontend/**/node_modules/
+
+# Java
+target/
+*.log
+
+# Env
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
